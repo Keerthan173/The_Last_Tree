@@ -96,3 +96,21 @@ A real-time animated storytelling experience using OpenGL graphics.
 * Export as video
 
 ---
+
+
+## 📷 Screenshots
+
+### 🌿 Living Forest
+![Forest](screenshots/scene1.png)
+
+### 🏭 Destruction Begins
+![Destruction](screenshots/scene2.png)
+
+### 🌳 The Collapse
+![Collapse](screenshots/scene3.png)
+
+### 🌳 The Last Tree
+![Last Tree](screenshots/scene4.png)
+
+### 🌱 Restoration
+![Restoration](screenshots/scene5.png)
